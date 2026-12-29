@@ -111,8 +111,6 @@ FRC-Epidemic-Interventions/
 
 ## Installation
 
-## Installation
-
 The computational framework is implemented in Python using
 Jupyter and the numerical, scientific and network-analysis
 libraries specified in `requirements.txt`.
